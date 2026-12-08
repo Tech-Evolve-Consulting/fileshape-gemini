@@ -1,0 +1,11 @@
+{
+  "name": "fileshape",
+  "version": "1.0.0",
+  "description": "Ask Gemini about your Excel, CSV and PDF files: collections, per-app access, masked or hidden columns, and exact read-only answers from every row.",
+  "mcpServers": {
+    "fileshape": {
+      "httpUrl": "https://mcp.fileshape.app/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
